@@ -26,6 +26,7 @@ import StatCard from '@/components/StatCard';
 import Card from '@/components/Card';
 import Loading from '@/components/Loading';
 import { analyticsApi } from '@/lib/api';
+import Navigation from '@/components/Navigation';
 
 // Register ChartJS
 ChartJS.register(
@@ -201,6 +202,7 @@ export default function Home() {
       <Head>
         <title>Analytics Dashboard - Day by Day Analysis</title>
       </Head>
+      <Navigation />
 
       <main className="min-h-screen bg-gradient-to-br from-gray-50 to-blue-50 p-8">
         <div className="mb-8">
